@@ -20,6 +20,38 @@
       <stop offset="0" stop-color="#FF8F00" stop-opacity="0.2"/>
       <stop offset="1" stop-color="#FF8F00" stop-opacity="0"/>
     </radialGradient>
+    <!-- 流星头部光晕 -->
+    <radialGradient id="head-fire" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFE3B0" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#FF8F00" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#FF8F00" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="head-violet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F3E4FF" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#B87AFF" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#7A00C2" stop-opacity="0"/>
+    </radialGradient>
+    <!-- 流星尾迹（沿流星体局部 X 轴，头亮尾淡） -->
+    <linearGradient id="tail-fire" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#FFB74D" stop-opacity="0.95"/>
+      <stop offset="0.4" stop-color="#FF8F00" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#FF8F00" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tail-amber" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#FFD79A" stop-opacity="0.9"/>
+      <stop offset="0.45" stop-color="#FFB74D" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#FFB74D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tail-violet" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#D9B8FF" stop-opacity="0.9"/>
+      <stop offset="0.45" stop-color="#B87AFF" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#7A00C2" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tail-white" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="0.45" stop-color="#EDEDED" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#CDCDCD" stop-opacity="0"/>
+    </linearGradient>
   </defs>
 
   <style>
@@ -60,6 +92,10 @@
     .o2 { stroke-dasharray: 26 74; animation: flow 9s linear infinite; }
     .o3 { stroke-dasharray: 26 74; animation: flow 13s linear infinite; }
     @keyframes flow { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -100; } }
+
+    /* 北斗七星连线呼吸（透明度起伏，像被大气扰动） */
+    .constellation { animation: consBreathe 9s ease-in-out infinite; }
+    @keyframes consBreathe { 0%,100% { opacity: 0.68; } 50% { opacity: 0.3; } }
 
     /* 流星：周期划过 */
     .m1 { stroke-linecap: round; animation: shoot 6.5s linear infinite; animation-delay: -1.1s; }
@@ -105,8 +141,19 @@
 
     .ring { stroke-dasharray: 20 80; animation: flow 7s linear infinite; }
 
+    /* 萤火：夏夜流萤，缓飘+呼吸明灭 */
+    .fly  { animation: flyWander 14s ease-in-out infinite, flyPulse 3.8s ease-in-out infinite; }
+    .fly2 { animation: flyWander 17s ease-in-out infinite, flyPulse 4.6s ease-in-out infinite; animation-delay: -6s, -1.7s; }
+    .fly3 { animation: flyWander 12s ease-in-out infinite, flyPulse 3.2s ease-in-out infinite; animation-delay: -3s, -0.9s; }
+    @keyframes flyWander {
+      0%,100% { transform: translate(0,0); }
+      33%     { transform: translate(48px,-26px); }
+      66%     { transform: translate(-28px,-54px); }
+    }
+    @keyframes flyPulse { 0%,100% { opacity: 0.85; } 50% { opacity: 0.12; } }
+
     @media (prefers-reduced-motion: reduce) {
-      .haloA,.haloB,.t1,.t2,.t3,.t4,.t5,.t6,.c1,.c2,.c3,.c4,.o1,.o2,.o3,.m1,.m2,.m3,.m4,.m5,.m6,.ring { animation: none; }
+      .haloA,.haloB,.t1,.t2,.t3,.t4,.t5,.t6,.c1,.c2,.c3,.c4,.o1,.o2,.o3,.m1,.m2,.m3,.m4,.m5,.m6,.ring,.constellation,.fly,.fly2,.fly3 { animation: none; }
     }
   </style>
 
@@ -321,26 +368,21 @@
     <path class="m6" pathLength="100" d="M930,282 L1000,345" stroke="#FFE3B0" stroke-width="1.8" fill="none"/>
   </g>
 
-  <!-- 星座连线 -->
-  <g stroke="#6E6E6E" stroke-width="1" opacity="0.6">
-    <line x1="1018" y1="58" x2="1108" y2="32"/>
-    <line x1="1018" y1="58" x2="872" y2="105"/>
-    <line x1="872" y1="105" x2="838" y2="66"/>
-    <line x1="1018" y1="58" x2="1042" y2="118"/>
-    <line x1="1042" y1="118" x2="1148" y2="142"/>
-    <line x1="1108" y1="32" x2="1188" y2="96"/>
-    <line x1="1188" y1="96" x2="1148" y2="142"/>
+  <!-- 北斗七星（真实星图相对坐标：斗魁四星+斗柄三星，柄向右下垂的夏夜形态） -->  <g class="constellation" stroke="#6E6E6E" stroke-width="1" fill="none" stroke-linecap="round">
+    <path d="M870,30 L866,94 L955,127 L991,87 L1056,99 L1106,112 L1147,179"/>
   </g>
 
   <!-- 星点（闪烁） -->
   <g fill="#FFFFFF">
-    <circle class="t1" cx="838" cy="66" r="2.5" fill="#FF8F00"/>
-    <circle class="t2" cx="872" cy="105" r="2"/>
-    <circle class="t3" cx="1018" cy="58" r="3" fill="#B87AFF"/>
-    <circle class="t4" cx="1108" cy="32" r="2.5"/>
-    <circle class="t1" cx="1188" cy="96" r="2.5" fill="#FF8F00"/>
-    <circle class="t2" cx="1148" cy="142" r="2"/>
-    <circle class="t3" cx="1042" cy="118" r="2.5" fill="#B87AFF"/>
+    <!-- 北斗七星：天枢/天璇/天玑/天权/玉衡/开阳/摇光 + 开阳辅星 -->
+    <circle class="t1" cx="870" cy="30" r="3.2" fill="#FFE3B0"/>
+    <circle class="t3" cx="866" cy="94" r="2.7"/>
+    <circle class="t2" cx="955" cy="127" r="2.6"/>
+    <circle class="t5" cx="991" cy="87" r="2.1"/>
+    <circle class="t4" cx="1056" cy="99" r="3.2" fill="#D6E4FF"/>
+    <circle class="t6" cx="1106" cy="112" r="2.8"/>
+    <circle class="t2" cx="1147" cy="179" r="3.2" fill="#FFE3B0"/>
+    <circle class="t6" cx="1101" cy="106" r="1.2" fill="#EDEDED"/>
     <circle class="t4" cx="628" cy="178" r="2" fill="#FFB74D"/>
     <circle class="t5" cx="700" cy="120" r="1.5"/>
     <circle class="t6" cx="452" cy="338" r="2"/>
@@ -366,6 +408,15 @@
 
   <!-- SINCE 2012 装饰圆环（流动描边） -->
   <circle class="ring" cx="150" cy="600" r="42" stroke="#FF8F00" stroke-width="1.2" fill="none" opacity="0.55" pathLength="100"/>
+
+  <!-- 夏夜流萤 -->
+  <g>
+    <circle class="fly"  cx="700"  cy="560" r="2.6" fill="#FFD79A"/>
+    <circle class="fly2" cx="880"  cy="620" r="2.0" fill="#FFE9B8"/>
+    <circle class="fly3" cx="520"  cy="640" r="2.2" fill="#FFC46B"/>
+    <circle class="fly2" cx="1240" cy="600" r="1.8" fill="#E9D5FF"/>
+    <circle class="fly"  cx="1420" cy="648" r="2.1" fill="#FFD79A"/>
+  </g>
 
   <!-- 左侧主文案 -->
   <text x="118" y="248" font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="118" font-weight="800" fill="#F5F5F5">dddpeter</text>
