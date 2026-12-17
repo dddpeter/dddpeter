@@ -32,15 +32,52 @@
 
 ## 精选项目
 
-| 项目 | 简介 | 活跃度 |
-|------|------|--------|
-| [🤖 **himate**](https://github.com/dddpeter/himate) | Spring Boot 3.4 + LangChain4j 的个人智能体：意图路由、流式对话、文档问答、联网调研 | ![Java](https://img.shields.io/badge/Java-FF8F00?style=flat-square&logo=java&logoColor=white) ![最近提交](https://img.shields.io/github/last-commit/dddpeter/himate?style=flat-square&label=%E6%9C%80%E8%BF%91%E6%8F%90%E4%BA%A4) |
-| [🦈 **limulus**](https://github.com/dddpeter/limulus) | 单文件 Go 二进制的超高效 AI 助手：30+ 模型厂商、19+ 聊天渠道、MCP、Web UI | ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![最近提交](https://img.shields.io/github/last-commit/dddpeter/limulus?style=flat-square&label=%E6%9C%80%E8%BF%91%E6%8F%90%E4%BA%A4) |
-| [💬 **hermes-lark-streaming**](https://github.com/dddpeter/hermes-lark-streaming) | Hermes Agent 的飞书 / Lark Channel 插件 | ![Lark](https://img.shields.io/badge/%E9%A3%9E%E4%B9%A6%20%2F%20Lark-2563EB?style=flat-square&logo=lark&logoColor=white) ![最近提交](https://img.shields.io/github/last-commit/dddpeter/hermes-lark-streaming?style=flat-square&label=%E6%9C%80%E8%BF%91%E6%8F%90%E4%BA%A4) |
-| [🧹 **skill-audit**](https://github.com/dddpeter/skill-audit) | openclaw + hermes 的 Skill 审计与清理工具 | ![Python](https://img.shields.io/badge/Python-9333EA?style=flat-square&logo=python&logoColor=white) ![最近提交](https://img.shields.io/github/last-commit/dddpeter/skill-audit?style=flat-square&label=%E6%9C%80%E8%BF%91%E6%8F%90%E4%BA%A4) |
-| [📮 **email-mcp**](https://github.com/dddpeter/email-mcp) | 让 AI 轻松接管邮箱的 MCP 服务，支持 Claude 等客户端 | ![JavaScript](https://img.shields.io/badge/JavaScript-D97706?style=flat-square&logo=javascript&logoColor=white) ![最近提交](https://img.shields.io/github/last-commit/dddpeter/email-mcp?style=flat-square&label=%E6%9C%80%E8%BF%91%E6%8F%90%E4%BA%A4) |
-| [🔐 **gitleaks-scanner**](https://github.com/dddpeter/gitleaks-scanner) | Rust 实现的 Git 敏感信息（密钥/凭证）扫描工具 | ![Rust](https://img.shields.io/badge/Rust-7A00C2?style=flat-square&logo=rust&logoColor=white) ![最近提交](https://img.shields.io/github/last-commit/dddpeter/gitleaks-scanner?style=flat-square&label=%E6%9C%80%E8%BF%91%E6%8F%90%E4%BA%A4) |
-| [🌦️ **rainweather-flutter**](https://github.com/dddpeter/rainweather-flutter) | Flutter 跨平台天气应用 | ![Dart](https://img.shields.io/badge/Dart-42AA00?style=flat-square&logo=dart&logoColor=white) ![最近提交](https://img.shields.io/github/last-commit/dddpeter/rainweather-flutter?style=flat-square&label=%E6%9C%80%E8%BF%91%E6%8F%90%E4%BA%A4) |
+<table>
+  <thead>
+    <tr>
+      <th width="260">项目</th>
+      <th>简介</th>
+      <th width="240">活跃度</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/dddpeter/himate">🤖 <strong>himate</strong></a></td>
+      <td>Spring Boot 3.4 + LangChain4j 的个人智能体：意图路由、流式对话、文档问答、联网调研</td>
+      <td><img src="https://img.shields.io/badge/Java-FF8F00?style=flat-square&logo=java&logoColor=white" alt="Java"> <img src="https://img.shields.io/github/last-commit/dddpeter/himate?style=flat-square&label=%E6%9C%80%E8%BF%91%E6%8F%90%E4%BA%A4" alt="最近提交"></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/dddpeter/limulus">🦈 <strong>limulus</strong></a></td>
+      <td>单文件 Go 二进制的超高效 AI 助手：30+ 模型厂商、19+ 聊天渠道、MCP、Web UI</td>
+      <td><img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"> <img src="https://img.shields.io/github/last-commit/dddpeter/limulus?style=flat-square&label=%E6%9C%80%E8%BF%91%E6%8F%90%E4%BA%A4" alt="最近提交"></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/dddpeter/hermes-lark-streaming">💬 <strong>hermes-lark-streaming</strong></a></td>
+      <td>Hermes Agent 的飞书 / Lark Channel 插件</td>
+      <td><img src="https://img.shields.io/badge/%E9%A3%9E%E4%B9%A6%20%2F%20Lark-2563EB?style=flat-square&logo=lark&logoColor=white" alt="Lark"> <img src="https://img.shields.io/github/last-commit/dddpeter/hermes-lark-streaming?style=flat-square&label=%E6%9C%80%E8%BF%91%E6%8F%90%E4%BA%A4" alt="最近提交"></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/dddpeter/skill-audit">🧹 <strong>skill-audit</strong></a></td>
+      <td>openclaw + hermes 的 Skill 审计与清理工具</td>
+      <td><img src="https://img.shields.io/badge/Python-9333EA?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/github/last-commit/dddpeter/skill-audit?style=flat-square&label=%E6%9C%80%E8%BF%91%E6%8F%90%E4%BA%A4" alt="最近提交"></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/dddpeter/email-mcp">📮 <strong>email-mcp</strong></a></td>
+      <td>让 AI 轻松接管邮箱的 MCP 服务，支持 Claude 等客户端</td>
+      <td><img src="https://img.shields.io/badge/JavaScript-D97706?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/github/last-commit/dddpeter/email-mcp?style=flat-square&label=%E6%9C%80%E8%BF%91%E6%8F%90%E4%BA%A4" alt="最近提交"></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/dddpeter/gitleaks-scanner">🔐 <strong>gitleaks-scanner</strong></a></td>
+      <td>Rust 实现的 Git 敏感信息（密钥/凭证）扫描工具</td>
+      <td><img src="https://img.shields.io/badge/Rust-7A00C2?style=flat-square&logo=rust&logoColor=white" alt="Rust"> <img src="https://img.shields.io/github/last-commit/dddpeter/gitleaks-scanner?style=flat-square&label=%E6%9C%80%E8%BF%91%E6%8F%90%E4%BA%A4" alt="最近提交"></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/dddpeter/rainweather-flutter">🌦️ <strong>rainweather-flutter</strong></a></td>
+      <td>Flutter 跨平台天气应用</td>
+      <td><img src="https://img.shields.io/badge/Dart-42AA00?style=flat-square&logo=dart&logoColor=white" alt="Dart"> <img src="https://img.shields.io/github/last-commit/dddpeter/rainweather-flutter?style=flat-square&label=%E6%9C%80%E8%BF%91%E6%8F%90%E4%BA%A4" alt="最近提交"></td>
+    </tr>
+  </tbody>
+</table>
 
 <sub>📦 按<b>最近推送时间</b>排序 · <a href="https://github.com/dddpeter?tab=repositories&sort=pushed">查看全部仓库</a></sub>
 
